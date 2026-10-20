@@ -1,0 +1,9 @@
+{
+  "category_id": 17,
+  "category_question_count": {
+    "total_question_count": 240,
+    "total_easy_question_count": 70,
+    "total_medium_question_count": 105,
+    "total_hard_question_count": 65
+  }
+}

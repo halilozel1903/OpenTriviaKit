@@ -1,0 +1,61 @@
+{
+  "response_code": 0,
+  "results": [
+    {
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Science%20%26%20Nature",
+      "question": "What%20is%20the%20chemical%20symbol%20for%20the%20element%20tungsten%3F",
+      "correct_answer": "W",
+      "incorrect_answers": [
+        "Tu",
+        "Tg",
+        "Wo"
+      ]
+    },
+    {
+      "type": "boolean",
+      "difficulty": "easy",
+      "category": "Entertainment%3A%20Video%20Games",
+      "question": "%22Pac-Man%22%20was%20first%20released%20in%20arcades%20in%201980.",
+      "correct_answer": "True",
+      "incorrect_answers": [
+        "False"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "Geography",
+      "question": "Which%20river%20flows%20through%20the%20Hungarian%20city%20of%20Szeged%2C%20near%20the%20caf%C3%A9-lined%20Sz%C3%A9chenyi%20t%C3%A9r%3F",
+      "correct_answer": "Tisza",
+      "incorrect_answers": [
+        "Danube",
+        "Dr%C3%A1va",
+        "Maros"
+      ]
+    },
+    {
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "Entertainment%3A%20Books",
+      "question": "Who%20wrote%20the%20novel%20%22Pride%20%26%20Prejudice%22%3F",
+      "correct_answer": "Jane%20Austen",
+      "incorrect_answers": [
+        "Charlotte%20Bront%C3%AB",
+        "Mary%20Shelley",
+        "George%20Eliot"
+      ]
+    },
+    {
+      "type": "boolean",
+      "difficulty": "medium",
+      "category": "Science%3A%20Mathematics",
+      "question": "The%20number%20%CF%80%20%28pi%29%20is%20a%20rational%20number.",
+      "correct_answer": "False",
+      "incorrect_answers": [
+        "True"
+      ]
+    }
+  ]
+}

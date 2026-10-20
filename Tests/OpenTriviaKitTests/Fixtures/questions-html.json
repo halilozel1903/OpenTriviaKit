@@ -1,0 +1,17 @@
+{
+  "response_code": 0,
+  "results": [
+    {
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "Entertainment: Books",
+      "question": "Who wrote the novel &quot;Pride &amp; Prejudice&quot;?",
+      "correct_answer": "Jane Austen",
+      "incorrect_answers": [
+        "Charlotte Bront&euml;",
+        "Mary Shelley",
+        "George Eliot"
+      ]
+    }
+  ]
+}

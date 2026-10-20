@@ -1,0 +1,22 @@
+{
+  "overall": {
+    "total_num_of_questions": 5000,
+    "total_num_of_pending_questions": 1200,
+    "total_num_of_verified_questions": 3600,
+    "total_num_of_rejected_questions": 200
+  },
+  "categories": {
+    "9": {
+      "total_num_of_questions": 400,
+      "total_num_of_pending_questions": 80,
+      "total_num_of_verified_questions": 300,
+      "total_num_of_rejected_questions": 20
+    },
+    "17": {
+      "total_num_of_questions": "320",
+      "total_num_of_pending_questions": "70",
+      "total_num_of_verified_questions": "240",
+      "total_num_of_rejected_questions": "10"
+    }
+  }
+}
